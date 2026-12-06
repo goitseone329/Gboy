@@ -1,0 +1,6 @@
+{
+  "name": "NetCustom",
+  "description": "HTTP payload injector, tunnel profile builder, TLS/SNI inspector, and real-time host checker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
