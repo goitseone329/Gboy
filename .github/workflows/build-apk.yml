@@ -24,7 +24,7 @@ jobs:
 
       - name: Install & Build Web App
         run: |
-          npm install
+          npm install --legacy-peer-deps
           npm run build
           npx cap sync android
 
